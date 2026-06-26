@@ -1,0 +1,39 @@
+{
+  "users": [
+    {
+      "username": "cadet",
+      "password": "password123",
+      "clearance": "LEVEL 1"
+    },
+    {
+      "username": "officer",
+      "password": "password123",
+      "clearance": "LEVEL 2"
+    },
+    {
+      "username": "commander",
+      "password": "password123",
+      "clearance": "LEVEL 3"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "task_low_01",
+      "description": "Clean the dust filters in the main engine room.",
+      "clearanceRequired": "LEVEL 1",
+      "expirationTimestamp": 1893456000000
+    },
+    {
+      "id": "task_med_01",
+      "description": "Check the pressure and temperature levels of the fuel tanks.",
+      "clearanceRequired": "LEVEL 2",
+      "expirationTimestamp": 1893456000000
+    },
+    {
+      "id": "task_high_01",
+      "description": "Recalibrate life support telemetry matrix.",
+      "clearanceRequired": "LEVEL 3",
+      "expirationTimestamp": 1893456000000
+    }
+  ]
+}
